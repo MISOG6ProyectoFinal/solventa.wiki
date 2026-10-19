@@ -127,7 +127,7 @@ Nuestro Tablero se encuentra en [JIRA - Solventa](https://uniandes-team-fbynxgba
 
 ### 5.1. Funcionalidad Web
 
-Nuestra funcionalidad webse encuentra desplegada en el siguiente link [Solventa](https://dzwq94g5om86y.cloudfront.net/ops)
+Nuestra funcionalidad web se encuentra desplegada en el siguiente link [Solventa](https://dzwq94g5om86y.cloudfront.net/ops)
 
 ### 5.2. Funcionalidad Mobile
 
