@@ -101,7 +101,7 @@ Las Siguientes imagenes muestra el resultado de los Unit Test del Web con Covera
 
 ## 3. Historias de usuario detalladas del Sprint 2
 
-Nuestras Historias de usuarios para el sprint 2 se encuentra detallada en nuestro [JIRA](https://uniandes-team-fbynxgba.atlassian.net/jira/software/projects/KAN/list?jql=project%20%3D%20KAN%20AND%20labels%20%3D%20sprint-2%20ORDER%20BY%20cf%5B10019%5D%20ASC)
+Nuestras Historias de usuarios para el sprint 2 se encuentra detallada en nuestro [JIRA](https://uniandes-team-fbynxgba.atlassian.net/issues?jql=labels%20%3D%20Sprint-2%20ORDER%20BY%20project%20ASC%2C%20key%20ASC)
 
 Donde se puede acceder a cualquiera de las Historias de Usuario y ver el detalle, como se puede eobservar en la siguientes imagenes
 
@@ -119,3 +119,17 @@ Tambien se encuentra detallada en nuestro [tablero de Jira](https://uniandes-tea
 ## 4. Tablero del Proyecto
 
 Nuestro Tablero se encuentra en [JIRA - Solventa](https://uniandes-team-fbynxgba.atlassian.net/jira/software/projects/KAN/boards/2?filter=&groupBy=none)
+
+
+***
+
+## 5. Funcionalidades
+
+### 5.1. Funcionalidad Web
+
+Nuestra funcionalidad webse encuentra desplegada en el siguiente link [Solventa](https://dzwq94g5om86y.cloudfront.net/ops)
+
+### 5.2. Funcionalidad Mobile
+
+Nuestra funcionalidad Mobile se encuentra se puede generar un apk como lo indica el readme del proyecto, pero tambièn pueden observar lo que llevamos hasta el momento en el siguiente [Video](https://drive.google.com/file/d/17doC4HWLBbQTgh9hVtkn5b0vqdosDC6_/view?usp=sharing)
+
