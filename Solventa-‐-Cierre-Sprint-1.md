@@ -50,9 +50,72 @@ Pull request. Al terminar, abre un PR con destino main y asigna como revisores a
 
 * **Merge**. Con ambas condiciones cumplidas se hace el merge a main. La nueva implementación queda integrada en el monorepo y el tablero del proyecto actualiza la historia a Done mediante automatización.
 
+## 1.3. Ejecución de pruebas
+
+Como se puede ver en la siguiente imagen se muestra el resumen de uno de los pull request, para este caso, es sobre la implementación web y backen de la aplicación.
+
+<img width="800" height="500" alt="image" src="https://github.com/user-attachments/assets/87e93772-f6b3-437b-8a2c-b9acfe0d0ac4" />
+
+Las siguientes imagenes muestran el resultado de los Unit test del backend con Coverage.
+
+<img width="800" height="500" alt="image" src="https://github.com/user-attachments/assets/9bf86589-e92e-4921-8d9b-69331b6ce876" />
+<img width="800" height="500" alt="image" src="https://github.com/user-attachments/assets/2a4f4c6a-7c8a-477f-8174-89b1f901e44f" />
+<img width="800" height="500" alt="image" src="https://github.com/user-attachments/assets/434d4859-c9b2-4320-beb2-c95b51aa3bab" />
+
+Las Siguientes imagenes muestra el resultado de los Unit Test del Web con Coverage.
+
+<img width="800" height="500" alt="image" src="https://github.com/user-attachments/assets/e6f021e4-f521-4b15-a014-25cb7b48ddcb" />
+<img width="800" height="500" alt="image" src="https://github.com/user-attachments/assets/7e2f4aa6-2802-456c-87cc-9f283c01120e" />
+
+
+***
+
+## 2. Evidencias de cierre sprint-1
+
+### 2.1. Burndown chart 
+
+![alt](https://github.com/MISOG6ProyectoFinal/solventa/blob/main/tools/project-metrics/output/burndown.svg)
+
+### 2.2. Velocity chart
+
+![alt](https://github.com/MISOG6ProyectoFinal/solventa/blob/main/tools/project-metrics/output/velocity.svg)
+
+### 2.3. Value chart 
+
+![alt](https://github.com/MISOG6ProyectoFinal/solventa/blob/main/tools/project-metrics/output/business-value.svg)
+
+### 2.4. Releaseburndown chart
+
+![alt](https://github.com/MISOG6ProyectoFinal/solventa/blob/main/tools/project-metrics/output/release-burndown.svg)
+
+### 2.5. Codecoverage chart
+
+![alt](https://github.com/MISOG6ProyectoFinal/solventa/blob/main/tools/project-metrics/output/coverage.svg)
+
+### 2.6. Retrospectiva
+
+<img width="900" height="700" alt="image" src="https://github.com/user-attachments/assets/e98e8997-34a0-481f-8385-0c2c3dbaf8ae" />
+
+
+***
+
+## 3. Historias de usuario detalladas del Sprint 2
+
+Nuestras Historias de usuarios para el sprint 2 se encuentra detallada en nuestro [JIRA](https://uniandes-team-fbynxgba.atlassian.net/jira/software/projects/KAN/list?jql=project%20%3D%20KAN%20AND%20labels%20%3D%20sprint-2%20ORDER%20BY%20cf%5B10019%5D%20ASC)
+
+Donde se puede acceder a cualquiera de las Historias de Usuario y ver el detalle, como se puede eobservar en la siguientes imagenes
+
+<img width="1525" height="540" alt="image" src="https://github.com/user-attachments/assets/9888be81-cfee-4761-b7b4-bfbc483237de" />
+
+<img width="1279" height="851" alt="image" src="https://github.com/user-attachments/assets/6c17704a-70c5-457a-b424-36f181eb26ca" />
 
 
 
+Tambien se encuentra detallada en nuestro [tablero de Jira](https://uniandes-team-fbynxgba.atlassian.net/jira/software/projects/KAN/boards/2?filter=labels%20%3D%20sprint-2&groupBy=none)
 
 
+***
 
+## 4. Tablero del Proyecto
+
+Nuestro Tablero se encuentra en [JIRA - Solventa](https://uniandes-team-fbynxgba.atlassian.net/jira/software/projects/KAN/boards/2?filter=&groupBy=none)
