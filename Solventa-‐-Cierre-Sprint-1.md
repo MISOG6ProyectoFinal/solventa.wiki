@@ -131,5 +131,5 @@ Nuestra funcionalidad web se encuentra desplegada en el siguiente link [Solventa
 
 ### 5.2. Funcionalidad Mobile
 
-Nuestra funcionalidad Mobile se encuentra se puede generar un apk como lo indica el readme del proyecto, pero tambièn pueden observar lo que llevamos hasta el momento en el siguiente [Video](https://drive.google.com/file/d/17doC4HWLBbQTgh9hVtkn5b0vqdosDC6_/view?usp=sharing)
+Nuestra funcionalidad Mobile se puede generar un apk como lo indica el readme del proyecto, pero también pueden observar lo que llevamos implementado hasta el momento en el siguiente [Video](https://drive.google.com/file/d/17doC4HWLBbQTgh9hVtkn5b0vqdosDC6_/view?usp=sharing)
 
