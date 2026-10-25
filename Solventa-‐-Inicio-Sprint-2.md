@@ -2,7 +2,7 @@ El sprint 2 va del 19 de octubre al 1 de noviembre de 2026 (semanas 3 y 4). Esta
 
 ## 1. Sprint Backlog y asignación por integrante
 
-El alcance sale de la sección 12.4 del [documento de visión](https://github.com/MISOG6ProyectoFinal/solventa/blob/main/docs/Vision_Arquitectura.pdf) (versión 4.1): 36 puntos funcionales y 10 de arquitectura, 46 en total. En Jira son las tarjetas con la etiqueta [Sprint-2](https://uniandes-team-fbynxgba.atlassian.net/issues?jql=labels%20%3D%20Sprint-2%20ORDER%20BY%20project%20ASC%2C%20key%20ASC).
+El backlog del sprint 2 son las tarjetas de Jira con la etiqueta [Sprint-2](https://uniandes-team-fbynxgba.atlassian.net/issues?jql=labels%20%3D%20Sprint-2%20ORDER%20BY%20project%20ASC%2C%20key%20ASC).
 
 ### 1.1. Historias de usuario
 
