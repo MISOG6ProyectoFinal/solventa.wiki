@@ -74,23 +74,23 @@ Las Siguientes imagenes muestra el resultado de los Unit Test del Web con Covera
 
 ### 2.1. Burndown chart 
 
-![alt](https://github.com/MISOG6ProyectoFinal/solventa/blob/main/tools/project-metrics/output/burndown.svg)
+![alt](https://github.com/MISOG6ProyectoFinal/solventa/blob/900220c/tools/project-metrics/output/burndown.svg)
 
 ### 2.2. Velocity chart
 
-![alt](https://github.com/MISOG6ProyectoFinal/solventa/blob/main/tools/project-metrics/output/velocity.svg)
+![alt](https://github.com/MISOG6ProyectoFinal/solventa/blob/900220c/tools/project-metrics/output/velocity.svg)
 
 ### 2.3. Value chart 
 
-![alt](https://github.com/MISOG6ProyectoFinal/solventa/blob/main/tools/project-metrics/output/business-value.svg)
+![alt](https://github.com/MISOG6ProyectoFinal/solventa/blob/900220c/tools/project-metrics/output/business-value.svg)
 
 ### 2.4. Releaseburndown chart
 
-![alt](https://github.com/MISOG6ProyectoFinal/solventa/blob/main/tools/project-metrics/output/release-burndown.svg)
+![alt](https://github.com/MISOG6ProyectoFinal/solventa/blob/900220c/tools/project-metrics/output/release-burndown.svg)
 
 ### 2.5. Codecoverage chart
 
-![alt](https://github.com/MISOG6ProyectoFinal/solventa/blob/main/tools/project-metrics/output/coverage.svg)
+![alt](https://github.com/MISOG6ProyectoFinal/solventa/blob/900220c/tools/project-metrics/output/coverage.svg)
 
 ### 2.6. Retrospectiva
 
