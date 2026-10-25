@@ -14,7 +14,10 @@ El backlog del sprint 2 son las tarjetas de Jira con la etiqueta [Sprint-2](http
 | [KAN-34](https://uniandes-team-fbynxgba.atlassian.net/browse/KAN-34) | HU002: Capturar consentimiento digital para Open Finance y Open Data | 5 | 4 | Jerson Flórez | Finalizada |
 | [KAN-35](https://uniandes-team-fbynxgba.atlassian.net/browse/KAN-35) | HU003: Visualizar el desglose de cotización en tiempo real | 5 | 4 | Jerson Flórez | En curso |
 | [KAN-46](https://uniandes-team-fbynxgba.atlassian.net/browse/KAN-46) | HU014: API de cotización embebida | 8 | 5 | Jonatan Hernández | Finalizada |
-| | **Total funcional** | **36** | | | |
+| [KAN-50](https://uniandes-team-fbynxgba.atlassian.net/browse/KAN-50) | HU018: Operación degradada ante fallo de un tercero | 8 | 4 | Jonatan Hernández | Por hacer |
+| | **Total funcional** | **44** | | | |
+
+HU018 entró al sprint el 25 de octubre. Completa el ASR-10, que el sprint mide con ARQ-15.
 
 ### 1.2. Ítems de arquitectura
 
@@ -31,8 +34,8 @@ El backlog del sprint 2 son las tarjetas de Jira con la etiqueta [Sprint-2](http
 | Nicolás Cárdenas | 8 | 0 | 8 | 8 |
 | Daniel Serna | 10 | 0 | 10 | 5 |
 | Jerson Flórez | 10 | 10 | 20 | 5 |
-| Jonatan Hernández | 8 | 0 | 8 | 8 |
-| **Total** | **36** | **10** | **46** | **26** |
+| Jonatan Hernández | 16 | 0 | 16 | 8 |
+| **Total** | **44** | **10** | **54** | **26** |
 
 ### 1.4. Historias del sprint 3 que ya están en main
 
@@ -43,6 +46,16 @@ El backlog del sprint 2 son las tarjetas de Jira con la etiqueta [Sprint-2](http
 | [KAN-20](https://uniandes-team-fbynxgba.atlassian.net/browse/KAN-20) | HU025: Mapa interactivo y geolocalización de prestadores cercanos | Nicolás Cárdenas | [#54](https://github.com/MISOG6ProyectoFinal/solventa/pull/54), [#55](https://github.com/MISOG6ProyectoFinal/solventa/pull/55) |
 
 Estas historias cuentan en el sprint 3, que es donde las ubica el plan.
+
+### 1.5. Historias que entran al sprint 3
+
+| Jira | Historia | PH | BV | Responsable |
+|---|---|---:|---:|---|
+| [KAN-49](https://uniandes-team-fbynxgba.atlassian.net/browse/KAN-49) | HU017: Aplicación de alcances, cuotas y versión de contrato en el API Gateway | 8 | 5 | Jonatan Hernández |
+| [KAN-43](https://uniandes-team-fbynxgba.atlassian.net/browse/KAN-43) | HU011: Cuotas de consumo y aislamiento de carga por socio | 8 | 4 | Jonatan Hernández |
+| [KAN-41](https://uniandes-team-fbynxgba.atlassian.net/browse/KAN-41) | HU009: Rotación y revocación de credenciales | 5 | 3 | Jonatan Hernández |
+
+Con ellas el sprint 3 pasa de 62 a 83 PH.
 
 ***
 
@@ -141,7 +154,7 @@ El backend exige 85 % de cobertura para pasar. Las pruebas de carga con k6 está
 
 ![Sprint Burndown](https://raw.githubusercontent.com/wiki/MISOG6ProyectoFinal/solventa/assets/sprint-2/inicio/burndown.png)
 
-De 46 PH, 26 están cerrados: 21 el día 2 (HU023, HU031 y HU014) y 5 el día 3 (HU002). La línea real va por debajo de la ideal. Siguen abiertas HU003, HU032, ARQ-2 y ARQ-15, con 20 PH.
+De 54 PH, 26 están cerrados: 21 el día 2 (HU023, HU031 y HU014) y 5 el día 3 (HU002). Siguen abiertas HU003, HU018, HU032, ARQ-2 y ARQ-15, con 28 PH. HU018 entró el día 7, y la línea ideal ya la incluye desde el inicio.
 
 ### 3.2. Velocity chart
 
@@ -159,7 +172,7 @@ El sprint 2 sumó 19 puntos de business value: 15 el 20 de octubre y 4 el 21. El
 
 ![Release Burndown](https://raw.githubusercontent.com/wiki/MISOG6ProyectoFinal/solventa/assets/sprint-2/inicio/release-burndown.png)
 
-El release burndown se mueve al cerrar cada sprint. El plan del release es de 146 PH en tres sprints.
+El release burndown se mueve al cerrar cada sprint. El plan del release es de 175 PH en tres sprints: 38, 54 y 83.
 
 ***
 
