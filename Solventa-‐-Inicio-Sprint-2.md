@@ -35,26 +35,6 @@ El backlog del sprint 2 son las tarjetas de Jira con la etiqueta [Sprint-2](http
 | Jonatan Hernández | 16 | 0 | 16 | 8 |
 | **Total** | **44** | **10** | **54** | **26** |
 
-### 1.4. Historias del sprint 3 que ya están en main
-
-| Jira | Historia | Responsable | Pull requests |
-|---|---|---|---|
-| [KAN-47](https://uniandes-team-fbynxgba.atlassian.net/browse/KAN-47) | HU015: API de emisión de póliza desde el canal del socio | Jonatan Hernández | [#49](https://github.com/MISOG6ProyectoFinal/solventa/pull/49), [#50](https://github.com/MISOG6ProyectoFinal/solventa/pull/50) |
-| [KAN-21](https://uniandes-team-fbynxgba.atlassian.net/browse/KAN-21) | HU026: Solicitud de asistencia en sitio con un solo toque | Nicolás Cárdenas | [#51](https://github.com/MISOG6ProyectoFinal/solventa/pull/51), [#52](https://github.com/MISOG6ProyectoFinal/solventa/pull/52) |
-| [KAN-20](https://uniandes-team-fbynxgba.atlassian.net/browse/KAN-20) | HU025: Mapa interactivo y geolocalización de prestadores cercanos | Nicolás Cárdenas | [#54](https://github.com/MISOG6ProyectoFinal/solventa/pull/54), [#55](https://github.com/MISOG6ProyectoFinal/solventa/pull/55) |
-
-Estas historias cuentan en el sprint 3, que es donde las ubica el plan.
-
-### 1.5. Historias que entran al sprint 3
-
-| Jira | Historia | PH | BV | Responsable |
-|---|---|---:|---:|---|
-| [KAN-49](https://uniandes-team-fbynxgba.atlassian.net/browse/KAN-49) | HU017: Aplicación de alcances, cuotas y versión de contrato en el API Gateway | 8 | 5 | Jonatan Hernández |
-| [KAN-43](https://uniandes-team-fbynxgba.atlassian.net/browse/KAN-43) | HU011: Cuotas de consumo y aislamiento de carga por socio | 8 | 4 | Jonatan Hernández |
-| [KAN-41](https://uniandes-team-fbynxgba.atlassian.net/browse/KAN-41) | HU009: Rotación y revocación de credenciales | 5 | 3 | Jonatan Hernández |
-
-Con ellas el sprint 3 pasa de 62 a 83 PH.
-
 ***
 
 ## 2. Evidencias de avance DevOps
