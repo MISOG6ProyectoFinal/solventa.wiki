@@ -17,8 +17,6 @@ El backlog del sprint 2 son las tarjetas de Jira con la etiqueta [Sprint-2](http
 | [KAN-50](https://uniandes-team-fbynxgba.atlassian.net/browse/KAN-50) | HU018: Operación degradada ante fallo de un tercero | 8 | 4 | Jonatan Hernández | Por hacer |
 | | **Total funcional** | **44** | | | |
 
-HU018 entró al sprint el 25 de octubre. Completa el ASR-10, que el sprint mide con ARQ-15.
-
 ### 1.2. Ítems de arquitectura
 
 | Jira | ASR | PH | Responsable | Estado al 25 de octubre |
@@ -154,7 +152,7 @@ El backend exige 85 % de cobertura para pasar. Las pruebas de carga con k6 está
 
 ![Sprint Burndown](https://raw.githubusercontent.com/wiki/MISOG6ProyectoFinal/solventa/assets/sprint-2/inicio/burndown.png)
 
-De 54 PH, 26 están cerrados: 21 el día 2 (HU023, HU031 y HU014) y 5 el día 3 (HU002). Siguen abiertas HU003, HU018, HU032, ARQ-2 y ARQ-15, con 28 PH. HU018 entró el día 7, y la línea ideal ya la incluye desde el inicio.
+De 54 PH, 26 están cerrados: 21 el día 2 (HU023, HU031 y HU014) y 5 el día 3 (HU002). Siguen abiertas HU003, HU018, HU032, ARQ-2 y ARQ-15, con 28 PH.
 
 ### 3.2. Velocity chart
 
