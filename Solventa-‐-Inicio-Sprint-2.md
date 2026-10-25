@@ -73,6 +73,18 @@ Parámetros principales:
 - `CD` valida que la versión tenga la forma `v1.2.3` y despliega uno a la vez. Si el rollout no queda sano en 10 minutos, vuelve a la revisión anterior.
 - Lanzar `CD` a mano con un tag ya publicado vuelve a esa versión (rollback).
 
+Corrida del [CI en `main`](https://github.com/MISOG6ProyectoFinal/solventa/actions/runs/40217880097) con los ocho jobs en verde: detección de lo afectado, lint y build, y las pruebas y Sonar de cada aplicación.
+
+![Corrida del CI](https://raw.githubusercontent.com/wiki/MISOG6ProyectoFinal/solventa/assets/sprint-2/inicio/ci-run.png)
+
+[Checks de un pull request](https://github.com/MISOG6ProyectoFinal/solventa/pull/56/checks) que toca el despliegue. Backend Deploy Checks valida Terraform, los manifiestos y la imagen, y el CI corre en paralelo.
+
+![Checks de un pull request](https://raw.githubusercontent.com/wiki/MISOG6ProyectoFinal/solventa/assets/sprint-2/inicio/pr-checks.png)
+
+[Corrida de `CD` del release v0.0.14](https://github.com/MISOG6ProyectoFinal/solventa/actions/runs/40234395371). Prepara la versión, construye las ocho imágenes, despliega en el clúster y publica el portal web y el APK.
+
+![Corrida de CD](https://raw.githubusercontent.com/wiki/MISOG6ProyectoFinal/solventa/assets/sprint-2/inicio/cd-release.png)
+
 ### 2.3. Flujo de trabajo y estrategia de versionamiento
 
 - **Ramas.** Cada historia sale de `main` en su propia rama: `feat/hu014-cotizacion-embebida`, `feat/KAN-21-assistance-backend`, `fix/breaker-errores-cliente`, `jflorez-sprint2`.
@@ -85,6 +97,10 @@ Parámetros principales:
 | [v0.0.10](https://github.com/MISOG6ProyectoFinal/solventa/releases/tag/v0.0.10) | 21 de octubre | HU014, HU015, HU031 y HU026 |
 | [v0.0.11](https://github.com/MISOG6ProyectoFinal/solventa/releases/tag/v0.0.11) | 22 de octubre | API de prestadores cercanos (HU025) |
 | [v0.0.12](https://github.com/MISOG6ProyectoFinal/solventa/releases/tag/v0.0.12) a [v0.0.14](https://github.com/MISOG6ProyectoFinal/solventa/releases/tag/v0.0.14) | 25 de octubre | Registro desde la app, selector de idioma en el login y validaciones del registro |
+
+El release [v0.0.14](https://github.com/MISOG6ProyectoFinal/solventa/releases/tag/v0.0.14) trae su changelog y el APK que adjunta `CD`.
+
+![Releases](https://raw.githubusercontent.com/wiki/MISOG6ProyectoFinal/solventa/assets/sprint-2/inicio/releases.png)
 
 ### 2.4. Commits y pull requests
 
@@ -102,6 +118,10 @@ Parámetros principales:
 | [#55](https://github.com/MISOG6ProyectoFinal/solventa/pull/55) | Nicolás Cárdenas | HU025: mapa de prestadores en la app | 22 de octubre |
 | [#56](https://github.com/MISOG6ProyectoFinal/solventa/pull/56) | Nicolás Cárdenas | Registro desde la app en el backend | 25 de octubre |
 | [#57](https://github.com/MISOG6ProyectoFinal/solventa/pull/57) | Daniel Serna | Gráficas de la semana 3 | 25 de octubre |
+
+[Historial del CI](https://github.com/MISOG6ProyectoFinal/solventa/actions/workflows/ci.yml): cada push y cada pull request deja su corrida.
+
+![Historial del CI](https://raw.githubusercontent.com/wiki/MISOG6ProyectoFinal/solventa/assets/sprint-2/inicio/ci-runs.png)
 
 La lista completa está en [pull requests](https://github.com/MISOG6ProyectoFinal/solventa/pulls?q=is%3Apr+created%3A%3E%3D2026-10-19).
 
