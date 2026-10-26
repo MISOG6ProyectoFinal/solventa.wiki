@@ -1,3 +1,7 @@
+# ▶ [Video de evidencias del sprint 2](https://voicethread.com/myvoice/thread/34618760/197767267)
+
+***
+
 El sprint 2 va del 19 de octubre al 1 de noviembre de 2026 (semanas 3 y 4). Esta página muestra el corte del 25 de octubre, día 7 del sprint.
 
 ## 1. Sprint Backlog y asignación por integrante
