@@ -24,4 +24,4 @@ Gráficas generadas a partir de los datos del sprint 2 en Jira (etiqueta `Sprint
 
 ## Retrospectiva
 
-Pendiente.
+<img width="900" alt="Retrospectiva 4L del sprint 2" src="assets/sprint-2/deliverables/retrospectiva.png" />
