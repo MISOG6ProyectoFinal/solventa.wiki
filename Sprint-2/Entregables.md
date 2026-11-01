@@ -10,11 +10,11 @@ Lista de entregables del cierre de sprint (19 de octubre al 1 de noviembre de 20
 
 ## Evidencias de cierre de sprint (30 puntos)
 
-- Burndown chart (5 puntos): ver [Burndown chart](https://github.com/MISOG6ProyectoFinal/solventa/wiki/Evidencias-de-Cierre).
-- Velocity chart (5 puntos): ver [Velocity chart](https://github.com/MISOG6ProyectoFinal/solventa/wiki/Evidencias-de-Cierre).
-- Value chart (5 puntos): ver [Value chart](https://github.com/MISOG6ProyectoFinal/solventa/wiki/Evidencias-de-Cierre).
-- Release burndown chart (5 puntos): ver [Release burndown chart](https://github.com/MISOG6ProyectoFinal/solventa/wiki/Evidencias-de-Cierre).
-- Code coverage chart (5 puntos): ver [Code coverage chart](https://github.com/MISOG6ProyectoFinal/solventa/wiki/Evidencias-de-Cierre).
+- Burndown chart (5 puntos): ver [Burndown chart](https://github.com/MISOG6ProyectoFinal/solventa/wiki/Evidencias-de-Cierre#burndown-chart).
+- Velocity chart (5 puntos): ver [Velocity chart](https://github.com/MISOG6ProyectoFinal/solventa/wiki/Evidencias-de-Cierre#velocity-chart).
+- Value chart (5 puntos): ver [Value chart](https://github.com/MISOG6ProyectoFinal/solventa/wiki/Evidencias-de-Cierre#value-chart).
+- Release burndown chart (5 puntos): ver [Release burndown chart](https://github.com/MISOG6ProyectoFinal/solventa/wiki/Evidencias-de-Cierre#release-burndown-chart).
+- Code coverage chart (5 puntos): ver [Code coverage chart](https://github.com/MISOG6ProyectoFinal/solventa/wiki/Evidencias-de-Cierre#code-coverage-chart).
 - Retrospectiva (5 puntos): ver [Retrospectiva](https://github.com/MISOG6ProyectoFinal/solventa/wiki/Evidencias-de-Cierre#retrospectiva).
 
 ## Historias de usuario detalladas del Sprint 3 (20 puntos)
