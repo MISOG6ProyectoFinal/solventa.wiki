@@ -10,11 +10,11 @@ Lista de entregables del cierre de sprint (19 de octubre al 1 de noviembre de 20
 
 ## Evidencias de cierre de sprint (30 puntos)
 
-- Burndown chart (5 puntos): pendiente.
-- Velocity chart (5 puntos): pendiente.
-- Value chart (5 puntos): pendiente.
-- Release burndown chart (5 puntos): pendiente.
-- Code coverage chart (5 puntos): pendiente.
+- Burndown chart (5 puntos): ver [Burndown chart](Evidencias-de-Cierre-de-Sprint-2).
+- Velocity chart (5 puntos): ver [Velocity chart](Evidencias-de-Cierre-de-Sprint-2).
+- Value chart (5 puntos): ver [Value chart](Evidencias-de-Cierre-de-Sprint-2).
+- Release burndown chart (5 puntos): ver [Release burndown chart](Evidencias-de-Cierre-de-Sprint-2).
+- Code coverage chart (5 puntos): ver [Code coverage chart](Evidencias-de-Cierre-de-Sprint-2).
 - Retrospectiva (5 puntos): pendiente.
 
 ## Historias de usuario detalladas del Sprint 3 (20 puntos)
