@@ -9,4 +9,4 @@
 **Sprint 2**
 
 - [Inicio Sprint 2](https://github.com/MISOG6ProyectoFinal/solventa/wiki/Solventa-%E2%80%90-Inicio-Sprint-2)
-- [Entregables Sprint 2](Entregables-Sprint-2)
+- [Entregables Sprint 2](https://github.com/MISOG6ProyectoFinal/solventa/wiki/Sprint-2/Entregables)
