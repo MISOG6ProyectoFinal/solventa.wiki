@@ -19,11 +19,11 @@ Lista de entregables del cierre de sprint (19 de octubre al 1 de noviembre de 20
 
 ## Historias de usuario detalladas del Sprint 3 (20 puntos)
 
-- Detalle de las historias de usuario del Sprint 3 (20 puntos): pendiente.
+- Detalle de las historias de usuario del Sprint 3 (20 puntos): ver [Historias de usuario del Sprint 3](Historias-de-Usuario-Sprint-3).
 
 ## Tablero del proyecto (10 puntos)
 
-Pendiente.
+Ver [Tablero del proyecto](Tablero-del-Proyecto).
 
 ## Video con evidencias incluido funcionalidad (15 puntos)
 
