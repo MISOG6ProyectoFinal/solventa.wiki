@@ -2,6 +2,8 @@
 
 Lista de entregables del cierre de sprint (19 de octubre al 1 de noviembre de 2026).
 
+- [HUs trabajadas durante el Sprint 2](https://uniandes-team-fbynxgba.atlassian.net/issues?jql=labels%20%3D%20Sprint-2%20ORDER%20BY%20project%20ASC%2C%20key%20ASC)
+
 ## Evidencias de avance DevOps (25 puntos)
 
 - Commits / pull requests (10 puntos): ver [Commits y Pull Requests](https://github.com/MISOG6ProyectoFinal/solventa/wiki/Commits-y-Pull-Requests).
