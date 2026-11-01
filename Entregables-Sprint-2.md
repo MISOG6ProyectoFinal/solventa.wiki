@@ -1,0 +1,32 @@
+# Entregables del sprint
+
+Lista de entregables del cierre de sprint (19 de octubre al 1 de noviembre de 2026).
+
+## Evidencias de avance DevOps (25 puntos)
+
+- Commits / pull requests (10 puntos): ver [Commits y Pull Requests](Commits-y-Pull-Requests-Sprint-2).
+- Flujo de trabajo y estrategia de versionamiento (5 puntos): pendiente.
+- Ejecución de pruebas (10 puntos): pendiente.
+- Peer review (opcional): pendiente.
+- Revisión automática de código (opcional): pendiente.
+
+## Evidencias de cierre de sprint (30 puntos)
+
+- Burndown chart (5 puntos): pendiente.
+- Velocity chart (5 puntos): pendiente.
+- Value chart (5 puntos): pendiente.
+- Release burndown chart (5 puntos): pendiente.
+- Code coverage chart (5 puntos): pendiente.
+- Retrospectiva (5 puntos): pendiente.
+
+## Historias de usuario detalladas del Sprint 3 (20 puntos)
+
+- Detalle de las historias de usuario del Sprint 3 (20 puntos): pendiente.
+
+## Tablero del proyecto (10 puntos)
+
+Pendiente.
+
+## Video con evidencias incluido funcionalidad (15 puntos)
+
+Pendiente.
