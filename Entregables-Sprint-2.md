@@ -5,10 +5,8 @@ Lista de entregables del cierre de sprint (19 de octubre al 1 de noviembre de 20
 ## Evidencias de avance DevOps (25 puntos)
 
 - Commits / pull requests (10 puntos): ver [Commits y Pull Requests](Commits-y-Pull-Requests-Sprint-2).
-- Flujo de trabajo y estrategia de versionamiento (5 puntos): pendiente.
-- Ejecución de pruebas (10 puntos): pendiente.
-- Peer review (opcional): pendiente.
-- Revisión automática de código (opcional): pendiente.
+- Flujo de trabajo y estrategia de versionamiento (5 puntos): ver [Flujo de trabajo y estrategia de versionamiento](Flujo-de-Trabajo-y-Versionamiento-Sprint-2).
+- Ejecución de pruebas (10 puntos): ver [Ejecución de pruebas](Ejecucion-de-Pruebas-Sprint-2).
 
 ## Evidencias de cierre de sprint (30 puntos)
 

@@ -2,8 +2,6 @@
 
 Evidencias de avance DevOps del Sprint 2, comprendido entre el 19 de octubre y el 1 de noviembre de 2026.
 
-Volver a [Entregables del sprint](Entregables-Sprint-2).
-
 ## Pull Requests
 
 Todos los pull requests fueron creados y fusionados dentro del sprint.
