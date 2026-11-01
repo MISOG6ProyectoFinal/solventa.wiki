@@ -44,7 +44,7 @@ flowchart LR
 
 * **Construir**. Genera una imagen por servicio del backend y la publica en ECR con la versión del release.
 
-* **Desplegar**. Usa el Environment `dev`, que permite exigir una aprobación antes de tocar el clúster. Fija la versión en los manifiestos, los aplica con rolling update y espera a que los pods queden sanos. Si el despliegue no queda sano en 10 minutos, vuelve a la revisión anterior.
+* **Desplegar**. Cambia la versión de la imagen de cada servicio para que apunte a las recién publicadas en ECR, aplica los manifiestos en el clúster con rolling update (los pods se reemplazan de a poco, sin cortar el servicio) y espera a que queden sanos. Si no quedan sanos en 10 minutos, vuelve a la revisión anterior.
 
 * **Publicar el portal web**. Compila el portal con la URL del backend y lo publica en S3 y CloudFront.
 
