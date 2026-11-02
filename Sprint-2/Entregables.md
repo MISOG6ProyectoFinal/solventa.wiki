@@ -29,4 +29,4 @@ Ver [Tablero del proyecto](https://github.com/MISOG6ProyectoFinal/solventa/wiki/
 
 ## Video con evidencias incluido funcionalidad (15 puntos)
 
-Pendiente.
+- [Sprint 2 - Grupo 6](https://voicethread.com/myvoice/thread/34649854)
