@@ -91,3 +91,104 @@ Ejecución de [Despliegue Continuo CD](https://github.com/MISOG6ProyectoFinal/so
 <img width="1236" height="600" alt="image" src="https://github.com/user-attachments/assets/6e205958-2921-4d66-9d5a-fafde1cecba7" />
 
 
+
+### 2.3. Flujo de trabajo y estrategia de versionamiento
+
+<img width="600" height="800" alt="image" src="https://github.com/user-attachments/assets/00dbe2e9-d966-47d9-bd42-e505578aec67" />
+
+**Modelo adoptado**. El equipo trabaja sobre un Monorepo en GitHub(MISOG6ProyectoFinal/solventa) con un flujo basado en ramas de funcionalidad (feature branches) y pull requests (PR). main es la rama de integración y refleja siempre el estado estable del producto. Ningún cambio llega a ella por commit directo: todo ingresa mediante un PR que pasa por revisión por pares y validación automática.
+
+**Flujo de trabajo**
+
+* **Ramificación**. Cada integrante crea su propia rama feature a partir de main (por ejemplo, jflorez-sprint1). Así el trabajo en paralelo queda aislado y main no se ve afectada por código en desarrollo.
+
+* **Implementación y publicación**. El desarrollador implementa la historia de usuario y sube sus commits a su rama en GitHub.
+Pull request. Al terminar, abre un PR con destino main y asigna como revisores a los demás compañeros del equipo.
+
+* **Revisión por pares**. Los revisores inspeccionan los cambios y pueden dejar comentarios antes de aprobar. Esto asegura que al menos otras personas del equipo conozcan y validen cada cambio.
+
+* **Integración continua (CI)**. En paralelo, cada PR dispara de forma automática un pipeline. Evidencia en el repositorio: detect-affected, lint-build, backend-tests, web-tests y análisis de calidad con SonarQube por componente (backend-sonar, web-sonar). Las pruebas y el análisis de móvil se ejecutan solo cuando el cambio afecta ese componente.
+
+* **Puerta de calidad**. Si el pipeline falla o hay observaciones pendientes, el autor aplica los ajustes y hace un nuevo push a la misma rama. El PR se actualiza y el pipeline se ejecuta otra vez. El ciclo se repite hasta cumplir las dos condiciones: revisión aprobada y CI en verde.
+
+* **Merge**. Con ambas condiciones cumplidas se hace el merge a main. La nueva implementación queda integrada en el monorepo y el tablero del proyecto actualiza la historia a Done mediante automatización.
+
+**Nota**. Durante esta semana se realizó un despliegue que va de la version [v2.0.4](https://github.com/MISOG6ProyectoFinal/solventa/releases/tag/v2.0.4) a la [v2.1.0](https://github.com/MISOG6ProyectoFinal/solventa/releases/tag/v2.1.0), donde cada uno disparú si CD
+
+<img width="800" height="500" alt="image" src="https://github.com/user-attachments/assets/1cb8135d-5055-4094-85fb-c3b8a9ccac4f" />
+
+### 2.4. Commits y pull requests
+
+| PR | Autor | Contenido | Merge |
+|---|---|---|---|
+| [#85](https://github.com/MISOG6ProyectoFinal/solventa/pull/85) | Jerson Flórez | jflorez-sprint3 to main | 10 de noviembre |
+| [#86](https://github.com/MISOG6ProyectoFinal/solventa/pull/86) | Jerson Flórez | PR - jflorez-sprint3 a main | 11 de noviembre |
+| [#87](https://github.com/MISOG6ProyectoFinal/solventa/pull/87) | Jonatan Hernandez | fix(portal): El historial de endosos usa los textos de i18n | 12 de noviembre |
+| [#88](https://github.com/MISOG6ProyectoFinal/solventa/pull/88) | Jonatan Hernandez | fix(scripts): El script de datos congruentes no redefine el catálogo de Cotización | 12 de noviembre |
+| [#89](https://github.com/MISOG6ProyectoFinal/solventa/pull/89) | Jonatan Hernandez | feat(cotizacion): Cuota de consumo por socio (HU011) | 12 de noviembre |
+| [#90](https://github.com/MISOG6ProyectoFinal/solventa/pull/90) | Jonatan Hernandez | feat(canales): Gateway de socios con alcance, cuota y versión de contrato (HU017) | 12 de noviembre |
+| [#91](https://github.com/MISOG6ProyectoFinal/solventa/pull/91) | Jonatan Hernandez | feat(portal): Consumo y ajuste de la cuota del socio (HU011) | 12 de noviembre |
+| [#92](https://github.com/MISOG6ProyectoFinal/solventa/pull/92) | Jonatan Hernandez | fix(polizas): Tipos de endoso por ramo en la base de Pólizas | 12 de noviembre |
+| [#93](https://github.com/MISOG6ProyectoFinal/solventa/pull/93) | Jonatan Hernandez | feat: Rotación y revocación de la credencial del socio (HU009) | 12 de noviembre |
+| [#94](https://github.com/MISOG6ProyectoFinal/solventa/pull/94) | Jonatan Hernandez | fix(common): Circuit breaker con una sola prueba en half-open, compartido por destino | 12 de noviembre |
+| [#95](https://github.com/MISOG6ProyectoFinal/solventa/pull/95) | Jonatan Hernandez | chore(portal): Sin el simulador de Open Finance en el portal | 12 de noviembre |
+| [#96](https://github.com/MISOG6ProyectoFinal/solventa/pull/96) | Jonatan Hernandez | fix(siniestros): Un aviso solo se abre sobre una póliza activa del cliente | 12 de noviembre |
+| [#97](https://github.com/MISOG6ProyectoFinal/solventa/pull/97) | Jonatan Hernandez | fix(canales): El consentimiento de la cotización web debe ser del mismo cliente | 12 de noviembre |
+| [#98](https://github.com/MISOG6ProyectoFinal/solventa/pull/98) | Jonatan Hernandez | fix(canales): La cotización del móvil no expone campos internos | 12 de noviembre |
+| [#99](https://github.com/MISOG6ProyectoFinal/solventa/pull/99) | Jonatan Hernandez | fix(portal): El consentimiento no inventa máscara, código ni registro | 12 de noviembre |
+| [#100](https://github.com/MISOG6ProyectoFinal/solventa/pull/100) | Jonatan Hernandez | fix(canales): La lista de pólizas del portal sin N+1 | 12 de noviembre |
+| [#101](https://github.com/MISOG6ProyectoFinal/solventa/pull/101) | Jonatan Hernandez | perf(cotizacion): Presupuesto único, quórum temprano y caché primero (ASR-02) | 12 de noviembre |
+| [#102](https://github.com/MISOG6ProyectoFinal/solventa/pull/102) | Jonatan Hernandez | refactor(common): Un solo helper para el error de negocio | 12 de noviembre |
+| [#103](https://github.com/MISOG6ProyectoFinal/solventa/pull/103) | Jonatan Hernandez | refactor(canales): Validadores y lecturas de catálogo compartidos entre los BFF | 12 de noviembre |
+| [#104](https://github.com/MISOG6ProyectoFinal/solventa/pull/104) | Jonatan Hernandez | chore: Quita código sin uso | 12 de noviembre |
+| [#105](https://github.com/MISOG6ProyectoFinal/solventa/pull/105) | Jonatan Hernandez | fix(portal): El formulario de cotización sale del contrato del producto | 12 de noviembre |
+| [#106](https://github.com/MISOG6ProyectoFinal/solventa/pull/106) | Jonatan Hernandez | fix(canales): Un solo cobro de cotización y controles de prototipo detrás de un flag | 12 de noviembre |
+| [#107](https://github.com/MISOG6ProyectoFinal/solventa/pull/107) | Jonatan Hernandez | fix(canales): Ids de ruta validados en todos los BFF | 12 de noviembre |
+| [#108](https://github.com/MISOG6ProyectoFinal/solventa/pull/108) | Jonatan Hernandez | fix(polizas): La versión vigente del asegurado la decide Pólizas | 12 de noviembre |
+| [#109](https://github.com/MISOG6ProyectoFinal/solventa/pull/109) | Jonatan Hernandez | fix(common): Pool, ping, caché y timeouts acotados para ASR-02 y ASR-10 | 12 de noviembre |
+| [#110](https://github.com/MISOG6ProyectoFinal/solventa/pull/110) | Jonatan Hernandez | refactor: Contratos y constantes de negocio en un solo sitio | 12 de noviembre |
+| [#111](https://github.com/MISOG6ProyectoFinal/solventa/pull/111) | Jonatan Hernandez | refactor(polizas): Casos de uso por capacidad y repositorio en memoria aparte | 12 de noviembre |
+| [#112](https://github.com/MISOG6ProyectoFinal/solventa/pull/112) | Jonatan Hernandez | refactor(identidad): Casos de uso de KYC separados por capacidad | 12 de noviembre |
+| [#113](https://github.com/MISOG6ProyectoFinal/solventa/pull/113) | Jonatan Hernandez | docs: ASR-02 y ASR-10 al día con el código | 12 de noviembre |
+| [#114](https://github.com/MISOG6ProyectoFinal/solventa/pull/114) | Jonatan Hernandez | refactor(portal): Sistema de diseño aplicado con más sobriedad | 14 de noviembre |
+| [#115](https://github.com/MISOG6ProyectoFinal/solventa/pull/115) | Jonatan Hernandez | fix(deploy): Modo local con PostGIS multiarquitectura para Macs arm64 | 14 de noviembre |
+
+### 2.5. Ejecución de pruebas
+
+Corrida de referencia: [CI 43137800227](https://github.com/MISOG6ProyectoFinal/solventa/actions/runs/43137800227), del 12 de noviembre en `main`, con las tres aplicaciones afectadas.
+
+| Aplicación | Herramienta | Pruebas | Cobertura de líneas |
+|---|---|---:|---:|
+| Backend | pytest | 583 (14 omitidas) | 93 % |
+| Web | Vitest | 272 en 37 archivos | 96,9 % |
+| Mobile | Jest | 313 en 57 suites | 91,97 % |
+
+El backend exige 85 % de cobertura para pasar. Las pruebas de carga con k6 están en `apps/backend/load-tests`, y la evidencia de la semana está en [#104](https://github.com/MISOG6ProyectoFinal/solventa/pull/104).
+
+![Coverage](https://github.com/MISOG6ProyectoFinal/solventa/blob/main/tools/project-metrics/output/coverage.svg)
+
+## 3. Evidencias de avance semanal (semana 6)
+
+### 3.1. Burndown chart
+
+![Burndown](https://github.com/MISOG6ProyectoFinal/solventa/blob/main/tools/project-metrics/output/burndown.svg)
+
+### 3.2. Velocity chart
+
+![Velocity](https://github.com/MISOG6ProyectoFinal/solventa/blob/main/tools/project-metrics/output/velocity.svg)
+
+### 3.3. Value chart
+
+![Chart](https://github.com/MISOG6ProyectoFinal/solventa/blob/main/tools/project-metrics/output/release-burndown.svg)
+
+***
+
+## 4. Tablero del Proyecto
+
+- [Tablero de Jira](https://uniandes-team-fbynxgba.atlassian.net/jira/software/projects/KAN/boards/2?filter=labels%20%3D%20Sprint-3&groupBy=none)
+- [Historias y ASR del sprint 3](https://uniandes-team-fbynxgba.atlassian.net/issues?jql=labels+%3D+Sprint-3+ORDER+BY+project+ASC%2C+key+ASC)
+
+El estado de cada historia pasa por Tareas por hacer, En curso, En revisión y Finalizada. El equipo pasa una historia a Finalizada cuando su pull request queda en `main`.
+
+
+
