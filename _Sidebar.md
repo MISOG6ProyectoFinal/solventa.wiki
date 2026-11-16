@@ -13,3 +13,4 @@
 
 **Sprint 3**
 - [Semana 2 Sprint 3](https://github.com/MISOG6ProyectoFinal/solventa/wiki/Solventa-%E2%80%90-Segunda-Semana-Sprint-3)
+- [Disponibilidad](https://github.com/MISOG6ProyectoFinal/solventa/wiki/Disponibilidad)

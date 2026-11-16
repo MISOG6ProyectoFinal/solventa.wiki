@@ -29,6 +29,8 @@ El backlog del sprint 3 son las tarjetas de Jira con la etiqueta [Sprint-3](http
 | [ARQ-14](https://uniandes-team-fbynxgba.atlassian.net/jira/software/projects/ARQ/boards/3?filter=labels%20%3D%20Sprint-3&groupBy=none&selectedIssue=ARQ-14) | ASR-09: Pérdida de datos ante la caída de una zona | 5 | Nicolás Cárdenas | En curso |
 | | **Total arquitectura** | **15** | | |
 
+El trabajo sobre el atributo de calidad disponibilidad, junto con las pruebas y sus resultados, está documentado en [Disponibilidad](https://github.com/MISOG6ProyectoFinal/solventa/wiki/Disponibilidad). La tabla anterior conserva el estado del 14 de noviembre.
+
 ### 1.3. Carga por integrante
 
 | Integrante | PH funcionales | PH arquitectura | PH totales | PH cerrados |
