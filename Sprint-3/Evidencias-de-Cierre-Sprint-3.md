@@ -34,8 +34,4 @@ Cobertura de líneas por semana en `main`. Al cierre del sprint: portal web 96,9
 
 ## Retrospectiva
 
-| Qué funcionó | Qué aprendimos | Qué cambiamos en el siguiente sprint |
-|---|---|---|
-| Ocho releases en el sprint, de v2.0.1 a v2.2.1, cada uno desplegado en AWS por el CD. | Correr la colección de Postman completa contra AWS al cierre encontró dos desajustes: rutas y datos fijos de la colección, y la póliza del socio emitida sin tomador. Se corrigieron en [#125](https://github.com/MISOG6ProyectoFinal/solventa/pull/125), [#126](https://github.com/MISOG6ProyectoFinal/solventa/pull/126) y [#127](https://github.com/MISOG6ProyectoFinal/solventa/pull/127). | Correr el recorrido de Newman contra AWS después de cada CD, no solo al cierre. |
-| CI con detect-affected y Sonar en cada pull request; las tres apps cierran con más del 90 % de cobertura. | Las pruebas de disponibilidad (ASR-07, ASR-08 y ASR-09) necesitaron un clúster local con dos zonas para medir conmutación y pérdida de datos. | Pedir revisión de otro integrante en cada pull request además del CI. |
-| 16 de 16 ítems y 83 de 83 puntos finalizados, con tres ASR de disponibilidad medidos. | Medir con datos de Jira (fechas de resolución) dio un burndown más fiel que la carga manual. | Seguir con los ASR de escalabilidad (ASR-04 a ASR-06) usando el perfil de carga de k6 ya preparado. |
+<img width="900" alt="Retrospectiva 4L del sprint 3" src="https://raw.githubusercontent.com/wiki/MISOG6ProyectoFinal/solventa/assets/sprint-3/deliverables/retrospectiva.png" />
