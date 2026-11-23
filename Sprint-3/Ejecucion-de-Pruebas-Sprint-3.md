@@ -4,15 +4,17 @@ Las pruebas se ejecutan de forma automática en el workflow [`ci.yml`](https://g
 
 ## Resumen del cierre del sprint
 
+1.575 pruebas unitarias y de integración en total, con los últimos reportes de CI en `main`.
+
 | Componente | Herramienta | Pruebas | Cobertura | Ejecución |
 |---|---|---|---|---|
-| Backend | pytest | 982 exitosas en 10 suites (14 omitidas) | 93 % (7.079 sentencias y 918 ramas) | [CI del PR #126, 22 nov](https://github.com/MISOG6ProyectoFinal/solventa/actions/runs/45078703325) |
+| Backend | pytest | 982 exitosas en 10 suites (14 omitidas) | 94,0 % de sentencias (6.657 de 7.079) | [CI en main tras el PR #126, 22 nov](https://github.com/MISOG6ProyectoFinal/solventa/actions/runs/45079162044) |
 | Portal web | Vitest | 278 exitosas en 38 archivos | 96,92 % de líneas | [CI del PR #120, 17 nov](https://github.com/MISOG6ProyectoFinal/solventa/actions/runs/44096190054) |
 | App móvil | Jest | 315 exitosas en 57 suites | 91,97 % de líneas | [CI del PR #122, 21 nov](https://github.com/MISOG6ProyectoFinal/solventa/actions/runs/44849230230) |
 
 ## Backend
 
-Ejecución: [CI del PR #126](https://github.com/MISOG6ProyectoFinal/solventa/actions/runs/45078703325). Corrieron `detect-affected`, `lint-build`, `backend-tests` y `backend-sonar`; web y móvil se omitieron porque el cambio solo tocó el backend.
+Ejecución: [CI del push a main con el merge del PR #126](https://github.com/MISOG6ProyectoFinal/solventa/actions/runs/45079162044), el 22 de noviembre. Corrieron `detect-affected`, `lint-build`, `backend-tests` y `backend-sonar`; web y móvil se omitieron porque el cambio solo tocó el backend.
 
 <img width="900" alt="CI del backend" src="https://raw.githubusercontent.com/wiki/MISOG6ProyectoFinal/solventa/assets/sprint-3/deliverables/ci-backend.png" />
 
@@ -33,6 +35,7 @@ Job `backend-tests`: cada servicio corre sus pruebas con su propio entorno y al 
 
 ```text
 TOTAL      Stmts 7079   Miss 422   Branch 918   BrPart 106   Cover 93%
+# 6.657 de 7.079 sentencias cubiertas (94,0 %); con ramas, 93 %
 ```
 
 ## Portal web
