@@ -8,7 +8,7 @@ Las pruebas se ejecutan de forma automática en el workflow [`ci.yml`](https://g
 
 | Componente | Herramienta | Pruebas | Cobertura | Ejecución |
 |---|---|---|---|---|
-| Backend | pytest | 982 exitosas en 10 suites (14 omitidas) | 94,0 % de sentencias (6.657 de 7.079) | [CI en main tras el PR #126, 22 nov](https://github.com/MISOG6ProyectoFinal/solventa/actions/runs/45079162044) |
+| Backend | pytest | 982 exitosas en 10 suites (14 omitidas) | 94,0 % de líneas (6.657 de 7.079) | [CI en main tras el PR #126, 22 nov](https://github.com/MISOG6ProyectoFinal/solventa/actions/runs/45079162044) |
 | Portal web | Vitest | 278 exitosas en 38 archivos | 96,92 % de líneas | [CI del PR #120, 17 nov](https://github.com/MISOG6ProyectoFinal/solventa/actions/runs/44096190054) |
 | App móvil | Jest | 315 exitosas en 57 suites | 91,97 % de líneas | [CI del PR #122, 21 nov](https://github.com/MISOG6ProyectoFinal/solventa/actions/runs/44849230230) |
 
@@ -35,7 +35,7 @@ Job `backend-tests`: cada servicio corre sus pruebas con su propio entorno y al 
 
 ```text
 TOTAL      Stmts 7079   Miss 422   Branch 918   BrPart 106   Cover 93%
-# 6.657 de 7.079 sentencias cubiertas (94,0 %); con ramas, 93 %
+# 6.657 de 7.079 líneas cubiertas (94,0 %); contando también las ramas, 93 %
 ```
 
 ## Portal web
