@@ -28,6 +28,6 @@ Lista de entregables del cierre del sprint 3 (2 al 22 de noviembre de 2026).
 
 Ver [Tablero del proyecto](https://github.com/MISOG6ProyectoFinal/solventa/wiki/Tablero-del-Proyecto-Sprint-3), con los enlaces al tablero y a cada ítem en Jira.
 
-## Documentación de interfaz de usuario
+## Documentación del producto final
 
-- Aplicación móvil: [Guía de uso de la aplicación móvil (PDF)](https://raw.githubusercontent.com/wiki/MISOG6ProyectoFinal/solventa/assets/sprint-3/deliverables/guia-de-uso-solventa-movil.pdf), con el paso a paso para reportar siniestros y adjuntar evidencias, solicitar asistencia en sitio, cotizar y comprar un seguro, y renovar una póliza.
+- Instructivo de usuario para el uso del producto: [Guía de uso de la aplicación móvil (PDF)](https://raw.githubusercontent.com/wiki/MISOG6ProyectoFinal/solventa/assets/sprint-3/deliverables/guia-de-uso-solventa-movil.pdf), con el paso a paso para reportar siniestros y adjuntar evidencias, solicitar asistencia en sitio, cotizar y comprar un seguro, y renovar una póliza.
