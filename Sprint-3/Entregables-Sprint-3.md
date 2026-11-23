@@ -30,4 +30,5 @@ Ver [Tablero del proyecto](https://github.com/MISOG6ProyectoFinal/solventa/wiki/
 
 ## Documentación del producto final
 
+- Documentación técnica del producto: ver [Documentación técnica](https://github.com/MISOG6ProyectoFinal/solventa/wiki/Documentacion-Tecnica), con la arquitectura, las tecnologías, el despliegue en AWS, cómo ejecutar el proyecto, la configuración y las APIs de cada canal.
 - Instructivo de usuario para el uso del producto: [Guía de uso de la aplicación móvil (PDF)](https://raw.githubusercontent.com/wiki/MISOG6ProyectoFinal/solventa/assets/sprint-3/deliverables/guia-de-uso-solventa-movil.pdf), con el paso a paso para reportar siniestros y adjuntar evidencias, solicitar asistencia en sitio, cotizar y comprar un seguro, y renovar una póliza.
