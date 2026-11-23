@@ -26,4 +26,4 @@ Ver [Tablero del proyecto](https://github.com/MISOG6ProyectoFinal/solventa/wiki/
 
 ## Video con evidencias incluido funcionalidad (15 puntos)
 
-- Video del cierre del sprint 3: presentación del sprint, demo del portal web, la app móvil y el API de socios en AWS, y los pipelines de CI y CD.
+- [Video del cierre del sprint 3 en VoiceThread](https://voicethread.com/myvoice/thread/34796581): presentación del sprint, demo del portal web, la app móvil y el API de socios en AWS, los pipelines de CI y CD, y el recorrido por la wiki y el tablero en Jira.
