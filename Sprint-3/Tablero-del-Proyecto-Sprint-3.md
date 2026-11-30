@@ -18,11 +18,11 @@ Con el sprint 3 se cierra el proyecto. Las épicas con todos sus ítems terminad
 - ARQ-16 · Épica 1: Latencia
 - ARQ-18 · Épica 3: Disponibilidad
 
-Los siguientes ítems quedan fuera del alcance del proyecto y permanecen en el backlog:
+Los siguientes ítems quedan fuera del alcance del proyecto. Se movieron al backlog de Jira, sin finalizar, para que el tablero refleje solo el trabajo comprometido:
 
 | Tipo | Ítems |
 |---|---|
 | Historias de usuario | KAN-16 (HU021), KAN-22 (HU027), KAN-23 (HU028), KAN-24 (HU029), KAN-28 (HU033), KAN-29 (HU034), KAN-36 (HU004), KAN-44 (HU012), KAN-45 (HU013), KAN-51 (HU019) |
 | ASR | ARQ-4 (ASR-04), ARQ-5 (ASR-05), ARQ-11 (ASR-06), ARQ-21 (ASR-11), ARQ-22 (ASR-12), ARQ-23 (ASR-13), ARQ-24 (ASR-14) |
 
-Por esa razón las épicas que los contienen siguen abiertas: ARQ-17 (Escalabilidad), ARQ-19 (Facilidad de modificación), ARQ-20 (Facilidad de integración), KAN-1, KAN-4, KAN-7 y KAN-10, junto con sus features (KAN-2, KAN-3, KAN-5, KAN-6, KAN-8, KAN-9, KAN-11 y KAN-12).
+Por esa razón las épicas que los contienen siguen abiertas: ARQ-17 (Escalabilidad), ARQ-19 (Facilidad de modificación), ARQ-20 (Facilidad de integración), KAN-1, KAN-4, KAN-7 y KAN-10, junto con sus features (KAN-2, KAN-3, KAN-5, KAN-6, KAN-8, KAN-9, KAN-11 y KAN-12), que también están en el backlog.
