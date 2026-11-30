@@ -13,8 +13,7 @@ El seguimiento del trabajo se hace en Jira, en los proyectos KAN (historias de u
 | Sprint 1 | 8 | 43 |
 | Sprint 2 | 9 | 54 |
 | Sprint 3 | 16 | 83 |
-| Sin etiqueta de sprint (KAN-17, KAN-19) | 2 | 16 |
-| **Total finalizado** | **35** | **196** |
+| **Total finalizado** | **33** | **180** |
 | Fuera de alcance | 17 (10 HU y 7 ASR) | 69 (solo las HU tienen estimación) |
 
 ## Cierre del sprint 3
