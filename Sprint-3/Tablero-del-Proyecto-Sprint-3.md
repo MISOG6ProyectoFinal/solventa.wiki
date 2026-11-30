@@ -36,6 +36,10 @@ En el tablero de funcionalidades (KAN), la columna Done aparece en 0 porque Jira
 
 <img width="900" alt="Tablero de funcionalidades en Jira sin ítems pendientes" src="https://raw.githubusercontent.com/wiki/MISOG6ProyectoFinal/solventa/assets/sprint-3/deliverables/tablero-cerrado.png" />
 
+En el tablero de arquitectura (ARQ), la columna Done muestra los ASR finalizados en el sprint 3 (ARQ-12, ARQ-13 y ARQ-14).
+
+<img width="900" alt="Tablero de arquitectura en Jira sin ítems pendientes" src="https://raw.githubusercontent.com/wiki/MISOG6ProyectoFinal/solventa/assets/sprint-3/deliverables/tablero-arquitectura-cerrado.png" />
+
 ## Fuera de alcance
 
 Los siguientes ítems quedan fuera del alcance del proyecto y no se marcaron como finalizados:
