@@ -18,6 +18,10 @@ Con el sprint 3 se cierra el proyecto. Las épicas con todos sus ítems terminad
 - ARQ-16 · Épica 1: Latencia
 - ARQ-18 · Épica 3: Disponibilidad
 
+El tablero del proyecto queda sin ítems pendientes en ninguna columna:
+
+<img width="900" alt="Tablero del proyecto en Jira sin ítems pendientes" src="https://raw.githubusercontent.com/wiki/MISOG6ProyectoFinal/solventa/assets/sprint-3/deliverables/tablero-cerrado.png" />
+
 Los siguientes ítems quedan fuera del alcance del proyecto. Se movieron al backlog de Jira, sin finalizar, para que el tablero refleje solo el trabajo comprometido:
 
 | Tipo | Ítems |
